@@ -25,7 +25,7 @@
   "Korean",
   "Japanese"
  ],
- "note_safety": "Brand safety. Shows in blockGenres, or whose name or summary has a word from blockShowWords, never appear. blockShows lists show names to hide by hand. Headlines and trailer titles with a word from blockWords are dropped. Remove 'Horror' from blockGenres if you want mainstream horror shows listed.",
+ "note_safety": "Brand safety. Shows in blockGenres, or whose name or summary has a word from blockShowWords, never appear. blockShows lists show names to hide by hand. Headlines and trailer titles with a word from blockWords are dropped. Remove 'Horror' from blockGenres if you want mainstream horror shows listed. blockChannels hides every show from those channels. skipSoaps hides daily soaps (shows on 4+ days a week, or numbered by year).",
  "safety": {
   "blockGenres": [
    "Adult",
@@ -60,7 +60,16 @@
    "hentai",
    "ecchi",
    "dating show",
-   "onlyfans"
+   "onlyfans",
+   "killer",
+   "murderer",
+   "strip club",
+   "mafia",
+   "gangster",
+   "gang",
+   "yakuza",
+   "psychopath",
+   "dexter"
   ],
   "blockWords": [
    "sex",
@@ -111,7 +120,19 @@
    "ecchi"
   ],
   "blockShows": [],
-  "skipDailyShows": true
+  "skipDailyShows": true,
+  "blockChannels": [
+   "Starz",
+   "STARZ",
+   "BET+",
+   "BET",
+   "Showtime",
+   "Paramount+ with Showtime",
+   "Cinemax",
+   "Playboy TV",
+   "Adult Swim"
+  ],
+  "skipSoaps": true
  },
  "note_platforms": "Watch buttons: if a show's official site is on the platform's own domain it links there, otherwise to the platform's home page below. Availability differs by country.",
  "platforms": {
@@ -207,7 +228,7 @@
    "cat": "games"
   }
  ],
- "note_feeds": "Headlines from publishers' public RSS feeds, headline and link only. Headlines with 'review' also show under Reviews. A failed feed is skipped and named in the build log.",
+ "note_feeds": "Headlines from publishers' public RSS feeds, headline and link only. Headlines with 'review' also show under Reviews. A failed feed is skipped and named in the build log. Feeds marked onlyIf keep only headlines with a word from that list.",
  "feeds": [
   {
    "source": "Collider",
@@ -262,17 +283,20 @@
   {
    "source": "Polygon",
    "url": "https://www.polygon.com/rss/index.xml",
-   "cat": "games"
+   "cat": "games",
+   "onlyIf": "gameWords"
   },
   {
    "source": "Eurogamer",
    "url": "https://www.eurogamer.net/feed",
-   "cat": "games"
+   "cat": "games",
+   "onlyIf": "gameWords"
   },
   {
    "source": "PC Gamer",
    "url": "https://www.pcgamer.com/rss/",
-   "cat": "games"
+   "cat": "games",
+   "onlyIf": "gameWords"
   }
  ],
  "routeWords": {
@@ -406,5 +430,71 @@
   "projectId": "",
   "appId": ""
  },
- "reactions": [["hype", "\ud83d\udd25", "Hype"], ["lol", "\ud83d\ude02", "LOL"], ["cried", "\ud83d\ude2d", "Cried"], ["mind", "\ud83e\udd2f", "Mind-blown"], ["loved", "\ud83d\ude0d", "Loved it"]]
+ "reactions": [
+  [
+   "hype",
+   "🔥",
+   "Hype"
+  ],
+  [
+   "lol",
+   "😂",
+   "LOL"
+  ],
+  [
+   "cried",
+   "😭",
+   "Cried"
+  ],
+  [
+   "mind",
+   "🤯",
+   "Mind-blown"
+  ],
+  [
+   "loved",
+   "😍",
+   "Loved it"
+  ]
+ ],
+ "gameWords": [
+  "game",
+  "games",
+  "gaming",
+  "gamer",
+  "playstation",
+  "ps5",
+  "ps4",
+  "xbox",
+  "nintendo",
+  "switch",
+  "steam",
+  "pc",
+  "console",
+  "rpg",
+  "jrpg",
+  "mmo",
+  "dlc",
+  "patch",
+  "update",
+  "trailer",
+  "review",
+  "release",
+  "esports",
+  "gameplay",
+  "indie",
+  "remake",
+  "remaster",
+  "shooter",
+  "handheld",
+  "controller",
+  "studio",
+  "developer",
+  "publisher",
+  "launch",
+  "early access",
+  "speedrun",
+  "boss",
+  "level"
+ ]
 }
