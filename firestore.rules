@@ -1,0 +1,21 @@
+rules_version = '2';
+// BingeWatch ratings and reactions: anyone can read the counts; a visitor can only add 1 to one counter at a time.
+// No names, no text, no personal data is stored.
+service cloud.firestore {
+  match /databases/{db}/documents {
+    function fields() { return ['r1', 'r2', 'r3', 'r4', 'r5', 'hype', 'lol', 'cried', 'mind', 'loved']; }
+    match /shows/{slug} {
+      allow read: if true;
+      allow create: if slug.matches('^[a-z0-9-]{1,80}$')
+        && request.resource.data.keys().hasOnly(fields())
+        && request.resource.data.size() == 1
+        && request.resource.data.values()[0] == 1;
+      allow update: if request.resource.data.diff(resource.data).affectedKeys().size() == 1
+        && request.resource.data.diff(resource.data).affectedKeys().hasOnly(fields())
+        && request.resource.data[request.resource.data.diff(resource.data).affectedKeys().toList()[0]]
+           == resource.data.get(request.resource.data.diff(resource.data).affectedKeys().toList()[0], 0) + 1;
+      allow delete: if false;
+    }
+    match /{document=**} { allow read, write: if false; }
+  }
+}
