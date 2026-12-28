@@ -15,7 +15,8 @@
    "US",
    "GB",
    "KR",
-   "JP"
+   "JP",
+   "IN"
   ],
   "pastDays": 6,
   "futureDays": 7
@@ -23,7 +24,15 @@
  "languages": [
   "English",
   "Korean",
-  "Japanese"
+  "Japanese",
+  "Hindi",
+  "Tamil",
+  "Telugu",
+  "Malayalam",
+  "Kannada",
+  "Marathi",
+  "Bengali",
+  "Punjabi"
  ],
  "note_safety": "Brand safety. Shows in blockGenres, or whose name or summary has a word from blockShowWords, never appear. blockShows lists show names to hide by hand. Headlines and trailer titles with a word from blockWords are dropped. Remove 'Horror' from blockGenres if you want mainstream horror shows listed. blockChannels hides every show from those channels. skipSoaps hides daily soaps (shows on 4+ days a week, or numbered by year).",
  "safety": {
@@ -69,7 +78,22 @@
    "gang",
    "yakuza",
    "psychopath",
-   "dexter"
+   "dexter",
+   "bold web series",
+   "charmsukh",
+   "palang tod",
+   "gandii baat",
+   "gandi baat",
+   "kamasutra",
+   "savita bhabhi",
+   "underworld",
+   "don",
+   "hitman",
+   "contract killer",
+   "crime lord",
+   "assassin",
+   "bloodbath",
+   "massacre"
   ],
   "blockWords": [
    "sex",
@@ -130,9 +154,67 @@
    "Paramount+ with Showtime",
    "Cinemax",
    "Playboy TV",
-   "Adult Swim"
+   "Adult Swim",
+   "Ullu",
+   "ULLU",
+   "ALTT",
+   "ALTBalaji",
+   "ALT Balaji",
+   "Kooku",
+   "Hotshots",
+   "PrimeShots",
+   "Prime Shots",
+   "Rabbit Movies",
+   "Hunters",
+   "Atrangii",
+   "Bigshots",
+   "Nuefliks",
+   "HotHit",
+   "Woow",
+   "Fliz Movies",
+   "CinePrime",
+   "Voovi",
+   "Tri Flicks",
+   "MoodX",
+   "Besharams",
+   "Hokyo",
+   "Feneo",
+   "Chiku",
+   "Jalva",
+   "Kangan"
   ],
-  "skipSoaps": true
+  "skipSoaps": true,
+  "blockMovieGenres": [
+   "horror",
+   "erotic",
+   "porn",
+   "slasher",
+   "splatter",
+   "exploitation",
+   "sexploitation",
+   "gore",
+   "torture",
+   "snuff",
+   "adult",
+   "body horror",
+   "zombie",
+   "erotic thriller",
+   "sex comedy",
+   "gangster",
+   "crime thriller",
+   "neo-noir",
+   "b movie",
+   "crime film"
+  ],
+  "blockMpa": [
+   "R",
+   "NC-17",
+   "X",
+   "R rating",
+   "NC-17 rating",
+   "X rating",
+   "Restricted"
+  ]
  },
  "note_platforms": "Watch buttons: if a show's official site is on the platform's own domain it links there, otherwise to the platform's home page below. Availability differs by country.",
  "platforms": {
@@ -158,9 +240,19 @@
   "ITVX": "https://www.itv.com/",
   "Channel 4": "https://www.channel4.com/",
   "SonyLIV": "https://www.sonyliv.com/",
-  "ZEE5": "https://www.zee5.com/"
+  "ZEE5": "https://www.zee5.com/",
+  "Amazon MGM Studios": "https://www.primevideo.com/",
+  "Hotstar": "https://www.hotstar.com/",
+  "Sony LIV": "https://www.sonyliv.com/",
+  "Zee5": "https://www.zee5.com/",
+  "Amazon MX Player": "https://www.mxplayer.in/",
+  "MX Player": "https://www.mxplayer.in/",
+  "Amazon miniTV": "https://www.amazon.in/minitv",
+  "JioCinema": "https://www.hotstar.com/",
+  "Aha": "https://www.aha.video/",
+  "Sun NXT": "https://www.sunnxt.com/"
  },
- "note_trailers": "Official trailers only: each channel's own YouTube feed. 'name' must appear in the feed's channel name, so a wrong id is skipped, never shown. Only titles with trailer or teaser are kept.",
+ "note_trailers": "Official trailers only: each channel's own YouTube feed. 'name' must appear in the feed's channel name, so a wrong id is skipped, never shown. Only titles with trailer or teaser are kept. Channels with cat 'movies' only show a trailer when its title names a movie on the brand-safe movie list.",
  "trailerChannels": [
   {
    "name": "Netflix",
@@ -226,6 +318,56 @@
    "name": "IGN",
    "id": "UCKy1dAqELo0zrOtPkf0eTMw",
    "cat": "games"
+  },
+  {
+   "name": "Netflix India",
+   "id": "UCZSNzBgFub_WWil6TOTYwAg",
+   "cat": "ott"
+  },
+  {
+   "name": "Prime Video India",
+   "id": "UC4zWG9LccdWGUlF77LZ8toA",
+   "cat": "ott"
+  },
+  {
+   "name": "Sony LIV",
+   "id": "UCOQNJjhXwvAScuELTT_i7cQ",
+   "cat": "ott"
+  },
+  {
+   "name": "YRF",
+   "id": "UCbTLwN10NoCU4WDzLf1JMOA",
+   "cat": "movies"
+  },
+  {
+   "name": "Warner Bros",
+   "id": "UCjmJDM5pRKbUlVIzDYYWb6g",
+   "cat": "movies"
+  },
+  {
+   "name": "Universal Pictures",
+   "id": "UCq0OueAsdxH6b8nyAspwViw",
+   "cat": "movies"
+  },
+  {
+   "name": "Sony Pictures",
+   "id": "UCz97F7dMxBNOfGYu3rx8aCw",
+   "cat": "movies"
+  },
+  {
+   "name": "Paramount Pictures",
+   "id": "UCF9imwPMSGz4Vq1NiTWCC7g",
+   "cat": "movies"
+  },
+  {
+   "name": "Walt Disney Studios",
+   "id": "UCuaFvcY4MhZY3U43mMt1dYQ",
+   "cat": "movies"
+  },
+  {
+   "name": "Pixar",
+   "id": "UC_IRYSp4auq7hKLvziWVH6w",
+   "cat": "movies"
   }
  ],
  "note_feeds": "Headlines from publishers' public RSS feeds, headline and link only. Headlines with 'review' also show under Reviews. A failed feed is skipped and named in the build log. Feeds marked onlyIf keep only headlines with a word from that list.",
@@ -297,6 +439,25 @@
    "url": "https://www.pcgamer.com/rss/",
    "cat": "games",
    "onlyIf": "gameWords"
+  },
+  {
+   "source": "Koimoi",
+   "url": "https://www.koimoi.com/feed/",
+   "cat": "movies",
+   "india": true
+  },
+  {
+   "source": "Rolling Stone India",
+   "url": "https://rollingstoneindia.com/feed/",
+   "cat": "events",
+   "india": true,
+   "onlyIf": "eventWords"
+  },
+  {
+   "source": "NME",
+   "url": "https://www.nme.com/feed",
+   "cat": "events",
+   "onlyIf": "eventWords"
   }
  ],
  "routeWords": {
@@ -327,6 +488,16 @@
    "ps5",
    "steam",
    "gameplay"
+  ],
+  "movies": [
+   "box office",
+   "film",
+   "movie",
+   "movies",
+   "trailer launch",
+   "bollywood",
+   "tollywood",
+   "kollywood"
   ]
  },
  "perCategory": 24,
@@ -421,7 +592,10 @@
   "videoAd": true,
   "interstitialAd": true,
   "anchorAd": true,
-  "sideRailAds": true
+  "sideRailAds": true,
+  "movies": true,
+  "events": true,
+  "indianPicks": true
  },
  "note_firebase": "Star ratings and emoji reactions are stored in your Firebase project. Paste the web app config from Firebase here (it is meant to be public). Until it is filled in, the ratings box stays hidden.",
  "firebase": {
@@ -496,5 +670,38 @@
   "speedrun",
   "boss",
   "level"
- ]
+ ],
+ "indianLanguages": [
+  "Hindi",
+  "Tamil",
+  "Telugu",
+  "Malayalam",
+  "Kannada",
+  "Marathi",
+  "Bengali",
+  "Punjabi"
+ ],
+ "eventWords": [
+  "tour",
+  "concert",
+  "concerts",
+  "festival",
+  "gig",
+  "gigs",
+  "tickets",
+  "lineup",
+  "line-up",
+  "headline",
+  "headliner",
+  "dates",
+  "stadium",
+  "arena"
+ ],
+ "movies": {
+  "note": "Movie list from Wikidata (CC0), summaries from Wikipedia (CC BY-SA, credited). Refreshed hourly.",
+  "pastDays": 60,
+  "futureDays": 45,
+  "minSitelinks": 4,
+  "summaries": 40
+ }
 }

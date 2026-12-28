@@ -1,0 +1,33 @@
+{
+ "note": "Dates are as announced by the organisers and ticket sites, and can change. Always check the official ticket site before you buy. Update this list each month.",
+ "updated": "2026-12-28",
+ "regions": {
+  "india": [
+   { "name": "Arijit Singh: India Tour 2027", "what": "Nine-city arena tour, opening in Ahmedabad", "start": "2027-01-09", "end": "2027-05-15", "dates": "Jan 9 to May 15", "place": "Ahmedabad first, then eight more cities including Hyderabad", "tickets": "thumpN" },
+   { "name": "Gorillaz: The Mountain Tour", "what": "The virtual band's India stop", "start": "2027-01-23", "end": "2027-01-23", "dates": "Jan 23", "place": "District Arena at Terraform, Bengaluru", "tickets": "District" },
+   { "name": "Lollapalooza India 2027", "what": "Fifth edition, with Olivia Dean, Limp Bizkit, KATSEYE, Fontaines D.C. and 5 Seconds of Summer", "start": "2027-01-23", "end": "2027-01-24", "dates": "Jan 23 and 24", "place": "Mahalaxmi Race Course, Mumbai", "tickets": "BookMyShow" },
+   { "name": "Gorillaz: The Mountain Tour", "what": "The virtual band's Mumbai show", "start": "2027-01-27", "end": "2027-01-27", "dates": "Jan 27", "place": "Jio World Garden, Mumbai", "tickets": "District" },
+   { "name": "Foo Fighters", "what": "The band's first shows in India", "start": "2027-01-29", "end": "2027-01-29", "dates": "Jan 29", "place": "Bengaluru", "tickets": "BookMyShow" },
+   { "name": "Foo Fighters", "what": "The band's first shows in India", "start": "2027-01-31", "end": "2027-01-31", "dates": "Jan 31", "place": "Mahalaxmi Race Course, Mumbai", "tickets": "BookMyShow" },
+   { "name": "Shreya Ghoshal: Unstoppable", "what": "Valentine's Day concert on her India tour", "start": "2027-02-14", "end": "2027-02-14", "dates": "Feb 14", "place": "Indira Gandhi Arena, New Delhi", "tickets": "" }
+  ],
+  "us": [
+   { "name": "Backstreet Boys: Into the Millennium", "what": "Residency at Sphere", "start": "2027-01-01", "end": "2027-01-02", "dates": "Jan 1 and 2", "place": "Sphere, Las Vegas", "tickets": "" },
+   { "name": "Eagles: Live in Concert at Sphere", "what": "Residency weekends", "start": "2027-01-08", "end": "2027-01-23", "dates": "Jan 8, 9, 15, 16, 22 and 23", "place": "Sphere, Las Vegas", "tickets": "" },
+   { "name": "Wonho: NOCHE World Tour", "what": "US leg, ten cities", "start": "2027-01-09", "end": "2027-01-29", "dates": "Jan 9 to 29", "place": "Seattle to New York, with LA, Chicago and Dallas", "tickets": "" },
+   { "name": "Olivia Rodrigo: The Unraveled Tour", "what": "Ten nights in Los Angeles", "start": "2027-01-12", "end": "2027-01-29", "dates": "Jan 12 to 29", "place": "Intuit Dome, Inglewood, California", "tickets": "" },
+   { "name": "iHeartRadio ALTer EGO", "what": "One-night alternative music festival", "start": "2027-01-16", "end": "2027-01-16", "dates": "Jan 16", "place": "Kia Forum, Inglewood, California", "tickets": "" },
+   { "name": "Death Cab for Cutie", "what": "Arena show in Hawaii", "start": "2027-01-19", "end": "2027-01-19", "dates": "Jan 19", "place": "Neal S. Blaisdell Arena, Honolulu", "tickets": "" },
+   { "name": "Santana: Greatest Hits Live", "what": "An intimate evening with Santana", "start": "2027-01-20", "end": "2027-01-31", "dates": "Jan 20 to 31", "place": "House of Blues, Mandalay Bay, Las Vegas", "tickets": "" },
+   { "name": "Gracie Abrams: The Look at My Life Tour", "what": "West Coast arena shows", "start": "2027-01-26", "end": "2027-01-31", "dates": "Jan 26, 27 and 29 in Seattle, Jan 31 in Portland", "place": "Climate Pledge Arena, Seattle and Moda Center, Portland", "tickets": "" },
+   { "name": "Metallica: Life Burns Faster", "what": "Residency at Sphere", "start": "2027-01-28", "end": "2027-01-30", "dates": "Jan 28 and 30", "place": "Sphere, Las Vegas", "tickets": "" },
+   { "name": "Styx", "what": "Two nights in Las Vegas", "start": "2027-01-29", "end": "2027-01-30", "dates": "Jan 29 and 30", "place": "The Venetian Theatre, Las Vegas", "tickets": "" }
+  ],
+  "uk": [
+   { "name": "aespa", "what": "K-pop arena show", "start": "2027-01-14", "end": "2027-01-14", "dates": "Jan 14", "place": "AO Arena, Manchester", "tickets": "" },
+   { "name": "aespa", "what": "K-pop arena show", "start": "2027-01-16", "end": "2027-01-16", "dates": "Jan 16", "place": "The O2, London", "tickets": "" },
+   { "name": "Strictly Come Dancing: The Live Tour", "what": "The TV show's arena tour", "start": "2027-01-22", "end": "2027-02-14", "dates": "Jan 22 to Feb 14", "place": "Birmingham first, then Sheffield, Newcastle, Glasgow, Liverpool, Leeds, Manchester, Nottingham and London", "tickets": "Aloud.com" },
+   { "name": "Charli XCX", "what": "UK arena dates", "start": "2027-02-15", "end": "2027-02-20", "dates": "Feb 15 Glasgow, Feb 17 Manchester, Feb 19 and 20 London", "place": "OVO Hydro, Co-op Live and The O2", "tickets": "" }
+  ]
+ }
+}

@@ -1,72 +1,1089 @@
 {
  "note": "Our own writing. 'summaries' power the 60-second summaries, Tonight's pick and the fan favourites that fill a section's Top 10 when fewer than 10 shows aired this week. Add or edit entries freely; keep them spoiler-light, with spoilers only in 'spoiler'. 'quizzes' rotate one per day.",
  "summaries": [
-  {"name": "Friends", "cat": "sitcoms", "where": "Netflix or JioHotstar, depending on your country", "eps": "10 seasons, 236 episodes", "moods": ["laugh", "cozy"], "time": "short", "premise": "Six friends in New York share coffee, apartments, break-ups and a lot of very loud opinions through their twenties.", "verdict": "Worth it: the comfort rewatch every generation discovers again.", "spoiler": "Ross and Rachel's on-and-off story runs the whole show, and the last episode finally settles it."},
-  {"name": "The Office", "cat": "sitcoms", "where": "Peacock in the US; other platforms elsewhere", "eps": "9 seasons, 201 episodes", "moods": ["laugh", "cozy"], "time": "short", "premise": "A camera crew follows the staff of a small paper company in Scranton and their boss, who badly wants to be loved.", "verdict": "Worth it: push through season 1 and it becomes a classic.", "spoiler": "Michael Scott leaves at the end of season 7, and the documentary crew finally steps into the story in the last season."},
-  {"name": "Brooklyn Nine-Nine", "cat": "sitcoms", "where": "Netflix in many countries", "eps": "8 seasons, 153 episodes", "moods": ["laugh"], "time": "short", "premise": "A brilliant but childish detective and his squad solve cases under a captain who almost never smiles.", "verdict": "Worth it: fast jokes, warm characters, easy to start anywhere.", "spoiler": "The yearly Halloween heist episodes are the fan favourites, and the squad keeps score."},
-  {"name": "Abbott Elementary", "cat": "sitcoms", "where": "ABC in the US; Disney+ in many countries", "eps": "Ongoing", "moods": ["laugh", "cozy"], "time": "short", "premise": "A mockumentary about the teachers at an underfunded Philadelphia public school who keep showing up for their kids anyway.", "verdict": "Worth it: the easiest feel-good comedy on TV right now.", "spoiler": "Janine and Gregory's slow-burn friendship is the thread fans follow week to week."},
-  {"name": "Parks and Recreation", "cat": "sitcoms", "where": "Peacock in the US; other platforms elsewhere", "eps": "7 seasons, 125 episodes", "moods": ["laugh", "cozy"], "time": "short", "premise": "Leslie Knope, the most optimistic government employee alive, tries to build a park in a small Indiana town.", "verdict": "Worth it: start at season 2, where it finds its feet.", "spoiler": "The final season jumps a few years ahead and shows where everyone ends up."},
-  {"name": "Modern Family", "cat": "sitcoms", "where": "Disney+ or JioHotstar in many countries", "eps": "11 seasons, 250 episodes", "moods": ["laugh", "cozy"], "time": "short", "premise": "Three related households in Los Angeles, one big extended family, filmed documentary style.", "verdict": "Worth it for families: easy to watch together.", "spoiler": "The kids grow up on screen, and the series ends with the family's biggest move yet."},
-  {"name": "Schitt's Creek", "cat": "sitcoms", "where": "Netflix or Prime Video in many countries", "eps": "6 seasons, 80 episodes", "moods": ["laugh", "cozy", "cry"], "time": "short", "premise": "A rich family loses everything and has to live in the tiny town they once bought as a joke.", "verdict": "Worth it: gets warmer and funnier every season.", "spoiler": "Season 6 swept the comedy Emmys, and the ending is a happy one."},
-  {"name": "Ted Lasso", "cat": "ott", "where": "Apple TV+", "eps": "3 seasons, 34 episodes so far", "moods": ["laugh", "cozy", "cry"], "time": "night", "premise": "An American college football coach is hired to manage an English Premier League club, knowing nothing about football.", "verdict": "Worth it: the kindest show about sport ever made.", "spoiler": "AFC Richmond's fight against relegation drives season 1, and the ending of that season stings."},
-  {"name": "Only Murders in the Building", "cat": "ott", "where": "Hulu in the US; Disney+ or JioHotstar elsewhere", "eps": "5 seasons so far", "moods": ["laugh", "thrill", "cozy"], "time": "night", "premise": "Three neighbours who love true-crime podcasts start their own podcast about a death in their New York building.", "verdict": "Worth it: a cosy mystery with great jokes.", "spoiler": "Every season ends with a new death that sets up the next mystery."},
-  {"name": "Young Sheldon", "cat": "sitcoms", "where": "Netflix or JioHotstar in many countries", "eps": "7 seasons, 141 episodes", "moods": ["laugh", "cozy"], "time": "short", "premise": "Nine-year-old genius Sheldon Cooper starts high school in small-town Texas, long before The Big Bang Theory.", "verdict": "Worth it: sweeter and more emotional than you'd expect.", "spoiler": "The final season covers a big family loss that Sheldon mentioned in the original show."},
-  {"name": "Wednesday", "cat": "ott", "where": "Netflix", "eps": "2 seasons, 16 episodes", "moods": ["thrill", "laugh", "mind"], "time": "weekend", "premise": "Wednesday Addams is sent to Nevermore Academy, a school for outcasts, and starts solving a mystery nobody asked her to.", "verdict": "Worth it: sharp, stylish and very bingeable.", "spoiler": "Season 1's mystery is solved at the school's big anniversary night, with a reveal close to home."},
-  {"name": "The Bear", "cat": "ott", "where": "Hulu in the US; Disney+ or JioHotstar elsewhere", "eps": "4 seasons so far", "moods": ["thrill", "cry"], "time": "weekend", "premise": "A young star chef comes home to Chicago to run his family's chaotic sandwich shop.", "verdict": "Worth it: tense, moving and full of food. Expect a lot of swearing.", "spoiler": "The team turns the shop into a fine-dining restaurant, and the pressure starts in season 2."},
-  {"name": "Severance", "cat": "ott", "where": "Apple TV+", "eps": "2 seasons, 19 episodes", "moods": ["mind", "thrill"], "time": "weekend", "premise": "Office workers have their memories split, so their work selves never know their home lives, and the other way round.", "verdict": "Worth it: the mind-bending show everyone has theories about.", "spoiler": "The season 1 finale lets the work selves wake up in the outside world for the first time."},
-  {"name": "Shrinking", "cat": "ott", "where": "Apple TV+", "eps": "Ongoing", "moods": ["laugh", "cry", "cozy"], "time": "night", "premise": "A grieving therapist starts telling his patients exactly what he thinks, and it changes everyone's lives, including his own.", "verdict": "Worth it: funny and kind about hard things.", "spoiler": "Harrison Ford's grumpy senior therapist steals the show."},
-  {"name": "Heartstopper", "cat": "ott", "where": "Netflix", "eps": "3 seasons, 24 episodes", "moods": ["cozy", "cry"], "time": "night", "premise": "Two British schoolboys, Charlie and Nick, go from friends to something more.", "verdict": "Worth it: gentle, hopeful and short enough for one sitting.", "spoiler": "The story moves toward the end of school, with the last chapter planned as a film."},
-  {"name": "Emily in Paris", "cat": "ott", "where": "Netflix", "eps": "Ongoing", "moods": ["cozy", "laugh"], "time": "weekend", "premise": "A Chicago marketing executive moves to Paris for work and gets a new life, new friends and complicated romance.", "verdict": "Worth it as pure fun: watch for the outfits, not the logic.", "spoiler": "The love triangle around Emily and Gabriel keeps restarting every season."},
-  {"name": "One Piece", "cat": "ott", "where": "Netflix", "eps": "Ongoing", "moods": ["action", "laugh"], "time": "weekend", "premise": "The live-action take on the hit manga: Luffy and his crew set sail to find the legendary treasure, One Piece.", "verdict": "Worth it: a rare live-action anime adaptation that fans liked.", "spoiler": "Season 1 ends with the crew heading into the Grand Line."},
-  {"name": "Never Have I Ever", "cat": "ott", "where": "Netflix", "eps": "4 seasons, 40 episodes", "moods": ["laugh", "cozy"], "time": "night", "premise": "Devi, an Indian-American teen in California, wants a cooler life and a boyfriend after a terrible year.", "verdict": "Worth it: funny, quick and very relatable.", "spoiler": "The love triangle with Paxton and Ben runs all four seasons."},
-  {"name": "Ghosts", "cat": "series", "where": "CBS in the US; other platforms elsewhere", "eps": "Ongoing", "moods": ["laugh", "cozy"], "time": "short", "premise": "A young couple inherits a country house full of ghosts from different centuries, and only one of them can see them.", "verdict": "Worth it: silly, warm and easy to start.", "spoiler": "Each ghost has a mystery about how they died, revealed bit by bit."},
-  {"name": "Frieren: Beyond Journey's End", "cat": "anime", "where": "Crunchyroll", "eps": "28 episodes in season 1", "moods": ["cozy", "cry"], "time": "weekend", "premise": "After her party defeats the Demon King, an elf mage who lives for centuries sets out to understand the friends she outlived.", "verdict": "Worth it: one of the most beautiful anime in years.", "spoiler": "Frieren travels with new apprentices toward the place where souls rest."},
-  {"name": "Spy x Family", "cat": "anime", "where": "Crunchyroll or Netflix", "eps": "3 seasons so far", "moods": ["laugh", "action", "cozy"], "time": "weekend", "premise": "A spy builds a fake family for a mission, not knowing his wife is an assassin and his adopted daughter can read minds.", "verdict": "Worth it: action, comedy and family warmth in one.", "spoiler": "Anya keeps reading everyone's secrets, and nobody else in the family knows the full truth."},
-  {"name": "Sakamoto Days", "cat": "anime", "where": "Netflix", "eps": "Ongoing", "moods": ["action", "laugh"], "time": "night", "premise": "The deadliest hitman alive retires, gets married and runs a corner shop, until his past comes looking for him.", "verdict": "Worth it: fast, funny, with great fight choreography.", "spoiler": "A huge bounty on Sakamoto brings wave after wave of assassins."},
-  {"name": "One Piece (anime)", "cat": "anime", "where": "Crunchyroll, with some seasons on Netflix", "eps": "1,100+ episodes", "moods": ["action", "laugh", "cry"], "time": "weekend", "premise": "Rubber-bodied pirate Monkey D. Luffy sails with his crew to find the greatest treasure in the world.", "verdict": "Worth it if you want a show for years, not weeks.", "spoiler": "The Marineford arc is the turning point fans warn you about."},
-  {"name": "Haikyu!!", "cat": "anime", "where": "Crunchyroll or Netflix", "eps": "4 seasons, 85 episodes, plus films", "moods": ["action", "cry"], "time": "weekend", "premise": "A short but fearless boy joins his high school volleyball team and teams up with a genius setter he can't stand.", "verdict": "Worth it: the sports anime that makes you care about volleyball.", "spoiler": "Karasuno's tournament against Shiratorizawa in season 3 is the high point."},
-  {"name": "Kaguya-sama: Love Is War", "cat": "anime", "where": "Crunchyroll", "eps": "3 seasons, 37 episodes", "moods": ["laugh"], "time": "short", "premise": "Two student council geniuses are in love but too proud to confess, so they scheme to make the other one say it first.", "verdict": "Worth it: the funniest rom-com anime around.", "spoiler": "Season 3 finally moves the romance forward at the school festival."},
-  {"name": "The Apothecary Diaries", "cat": "anime", "where": "Crunchyroll or Netflix", "eps": "2 seasons, 48 episodes", "moods": ["mind", "cozy"], "time": "weekend", "premise": "A young apothecary working as a palace maid uses her knowledge of medicine to solve mysteries in the imperial court.", "verdict": "Worth it: clever, calm and addictive.", "spoiler": "The handsome official Jinshi has a secret about who he really is."},
-  {"name": "Blue Lock", "cat": "anime", "where": "Crunchyroll", "eps": "2 seasons, 38 episodes", "moods": ["action", "thrill"], "time": "night", "premise": "Japan locks 300 young strikers in a training facility to find the world's most selfish goal scorer.", "verdict": "Worth it for sports fans who like a battle-royale twist.", "spoiler": "Isagi and his teammates take on Japan's under-20 team in season 2."},
-  {"name": "Crash Landing on You", "cat": "kdrama", "where": "Netflix", "eps": "16 episodes", "moods": ["cozy", "cry", "laugh"], "time": "weekend", "premise": "A South Korean heiress is blown off course while paragliding and lands in North Korea, in the life of an army captain.", "verdict": "Worth it: the comfort K-drama people rewatch every winter.", "spoiler": "Yes, it ends well, and the Switzerland scenes come back."},
-  {"name": "Twenty-Five Twenty-One", "cat": "kdrama", "where": "Netflix", "eps": "16 episodes", "moods": ["cry", "cozy"], "time": "weekend", "premise": "In 1998, a teenage fencer chasing her dream meets a young man whose family lost everything in the financial crisis.", "verdict": "Worth it: a beautiful coming-of-age story.", "spoiler": "The ending divides fans, so bring tissues."},
-  {"name": "Extraordinary Attorney Woo", "cat": "kdrama", "where": "Netflix", "eps": "16 episodes", "moods": ["cozy", "mind", "cry"], "time": "weekend", "premise": "A brilliant young lawyer on the autism spectrum starts at a big law firm, with a love of whales and perfect recall of the law.", "verdict": "Worth it: warm, clever courtroom cases every episode.", "spoiler": "Woo's past with the firm's rival boss comes out in the last episodes."},
-  {"name": "Business Proposal", "cat": "kdrama", "where": "Netflix", "eps": "12 episodes", "moods": ["laugh", "cozy"], "time": "night", "premise": "A woman goes on a blind date in her friend's place to scare the man off, and he turns out to be her new boss.", "verdict": "Worth it: a quick, very funny rom-com.", "spoiler": "The second couple, the secretary and the best friend, gets just as much love from fans."},
-  {"name": "Queen of Tears", "cat": "kdrama", "where": "Netflix", "eps": "16 episodes", "moods": ["cry", "laugh"], "time": "weekend", "premise": "A married couple from very different families, a chaebol heiress and a country lawyer, face a crisis that tests everything.", "verdict": "Worth it: one of the biggest K-drama hits of recent years.", "spoiler": "A health crisis brings the couple back together just as a hostile takeover hits her family."},
-  {"name": "Lovely Runner", "cat": "kdrama", "where": "Viki or Prime Video in many countries", "eps": "16 episodes", "moods": ["cozy", "cry", "laugh"], "time": "weekend", "premise": "A devoted fan travels back in time to her school days to save the K-pop star she loves.", "verdict": "Worth it: the time-travel romance that took over social media.", "spoiler": "Every time she changes the past, the future shifts in a way she didn't plan."},
-  {"name": "When Life Gives You Tangerines", "cat": "kdrama", "where": "Netflix", "eps": "16 episodes", "moods": ["cry", "cozy"], "time": "weekend", "premise": "A family saga on Jeju Island that follows a bold girl and the quiet boy who loves her across a lifetime.", "verdict": "Worth it: everyone who watched it says to have tissues ready.", "spoiler": "The final episodes jump decades ahead and close every thread."},
-  {"name": "Reply 1988", "cat": "kdrama", "where": "Netflix in many countries", "eps": "20 episodes", "moods": ["cozy", "cry", "laugh"], "time": "weekend", "premise": "Five families on one alley in Seoul in 1988, and the teenage friends growing up together there.", "verdict": "Worth it: often named the best K-drama ever made.", "spoiler": "The show keeps you guessing who the heroine marries until the very end."}
+  {
+   "name": "Friends",
+   "cat": "sitcoms",
+   "where": "Netflix or JioHotstar, depending on your country",
+   "eps": "10 seasons, 236 episodes",
+   "moods": [
+    "laugh",
+    "cozy"
+   ],
+   "time": "short",
+   "premise": "Six friends in New York share coffee, apartments, break-ups and a lot of very loud opinions through their twenties.",
+   "verdict": "Worth it: the comfort rewatch every generation discovers again.",
+   "spoiler": "Ross and Rachel's on-and-off story runs the whole show, and the last episode finally settles it."
+  },
+  {
+   "name": "The Office",
+   "cat": "sitcoms",
+   "where": "Peacock in the US; other platforms elsewhere",
+   "eps": "9 seasons, 201 episodes",
+   "moods": [
+    "laugh",
+    "cozy"
+   ],
+   "time": "short",
+   "premise": "A camera crew follows the staff of a small paper company in Scranton and their boss, who badly wants to be loved.",
+   "verdict": "Worth it: push through season 1 and it becomes a classic.",
+   "spoiler": "Michael Scott leaves at the end of season 7, and the documentary crew finally steps into the story in the last season."
+  },
+  {
+   "name": "Brooklyn Nine-Nine",
+   "cat": "sitcoms",
+   "where": "Netflix in many countries",
+   "eps": "8 seasons, 153 episodes",
+   "moods": [
+    "laugh"
+   ],
+   "time": "short",
+   "premise": "A brilliant but childish detective and his squad solve cases under a captain who almost never smiles.",
+   "verdict": "Worth it: fast jokes, warm characters, easy to start anywhere.",
+   "spoiler": "The yearly Halloween heist episodes are the fan favourites, and the squad keeps score."
+  },
+  {
+   "name": "Abbott Elementary",
+   "cat": "sitcoms",
+   "where": "ABC in the US; Disney+ in many countries",
+   "eps": "Ongoing",
+   "moods": [
+    "laugh",
+    "cozy"
+   ],
+   "time": "short",
+   "premise": "A mockumentary about the teachers at an underfunded Philadelphia public school who keep showing up for their kids anyway.",
+   "verdict": "Worth it: the easiest feel-good comedy on TV right now.",
+   "spoiler": "Janine and Gregory's slow-burn friendship is the thread fans follow week to week."
+  },
+  {
+   "name": "Parks and Recreation",
+   "cat": "sitcoms",
+   "where": "Peacock in the US; other platforms elsewhere",
+   "eps": "7 seasons, 125 episodes",
+   "moods": [
+    "laugh",
+    "cozy"
+   ],
+   "time": "short",
+   "premise": "Leslie Knope, the most optimistic government employee alive, tries to build a park in a small Indiana town.",
+   "verdict": "Worth it: start at season 2, where it finds its feet.",
+   "spoiler": "The final season jumps a few years ahead and shows where everyone ends up."
+  },
+  {
+   "name": "Modern Family",
+   "cat": "sitcoms",
+   "where": "Disney+ or JioHotstar in many countries",
+   "eps": "11 seasons, 250 episodes",
+   "moods": [
+    "laugh",
+    "cozy"
+   ],
+   "time": "short",
+   "premise": "Three related households in Los Angeles, one big extended family, filmed documentary style.",
+   "verdict": "Worth it for families: easy to watch together.",
+   "spoiler": "The kids grow up on screen, and the series ends with the family's biggest move yet."
+  },
+  {
+   "name": "Schitt's Creek",
+   "cat": "sitcoms",
+   "where": "Netflix or Prime Video in many countries",
+   "eps": "6 seasons, 80 episodes",
+   "moods": [
+    "laugh",
+    "cozy",
+    "cry"
+   ],
+   "time": "short",
+   "premise": "A rich family loses everything and has to live in the tiny town they once bought as a joke.",
+   "verdict": "Worth it: gets warmer and funnier every season.",
+   "spoiler": "Season 6 swept the comedy Emmys, and the ending is a happy one."
+  },
+  {
+   "name": "Ted Lasso",
+   "cat": "ott",
+   "where": "Apple TV+",
+   "eps": "3 seasons, 34 episodes so far",
+   "moods": [
+    "laugh",
+    "cozy",
+    "cry"
+   ],
+   "time": "night",
+   "premise": "An American college football coach is hired to manage an English Premier League club, knowing nothing about football.",
+   "verdict": "Worth it: the kindest show about sport ever made.",
+   "spoiler": "AFC Richmond's fight against relegation drives season 1, and the ending of that season stings."
+  },
+  {
+   "name": "Only Murders in the Building",
+   "cat": "ott",
+   "where": "Hulu in the US; Disney+ or JioHotstar elsewhere",
+   "eps": "5 seasons so far",
+   "moods": [
+    "laugh",
+    "thrill",
+    "cozy"
+   ],
+   "time": "night",
+   "premise": "Three neighbours who love true-crime podcasts start their own podcast about a death in their New York building.",
+   "verdict": "Worth it: a cosy mystery with great jokes.",
+   "spoiler": "Every season ends with a new death that sets up the next mystery."
+  },
+  {
+   "name": "Young Sheldon",
+   "cat": "sitcoms",
+   "where": "Netflix or JioHotstar in many countries",
+   "eps": "7 seasons, 141 episodes",
+   "moods": [
+    "laugh",
+    "cozy"
+   ],
+   "time": "short",
+   "premise": "Nine-year-old genius Sheldon Cooper starts high school in small-town Texas, long before The Big Bang Theory.",
+   "verdict": "Worth it: sweeter and more emotional than you'd expect.",
+   "spoiler": "The final season covers a big family loss that Sheldon mentioned in the original show."
+  },
+  {
+   "name": "Wednesday",
+   "cat": "ott",
+   "where": "Netflix",
+   "eps": "2 seasons, 16 episodes",
+   "moods": [
+    "thrill",
+    "laugh",
+    "mind"
+   ],
+   "time": "weekend",
+   "premise": "Wednesday Addams is sent to Nevermore Academy, a school for outcasts, and starts solving a mystery nobody asked her to.",
+   "verdict": "Worth it: sharp, stylish and very bingeable.",
+   "spoiler": "Season 1's mystery is solved at the school's big anniversary night, with a reveal close to home."
+  },
+  {
+   "name": "The Bear",
+   "cat": "ott",
+   "where": "Hulu in the US; Disney+ or JioHotstar elsewhere",
+   "eps": "4 seasons so far",
+   "moods": [
+    "thrill",
+    "cry"
+   ],
+   "time": "weekend",
+   "premise": "A young star chef comes home to Chicago to run his family's chaotic sandwich shop.",
+   "verdict": "Worth it: tense, moving and full of food. Expect a lot of swearing.",
+   "spoiler": "The team turns the shop into a fine-dining restaurant, and the pressure starts in season 2."
+  },
+  {
+   "name": "Severance",
+   "cat": "ott",
+   "where": "Apple TV+",
+   "eps": "2 seasons, 19 episodes",
+   "moods": [
+    "mind",
+    "thrill"
+   ],
+   "time": "weekend",
+   "premise": "Office workers have their memories split, so their work selves never know their home lives, and the other way round.",
+   "verdict": "Worth it: the mind-bending show everyone has theories about.",
+   "spoiler": "The season 1 finale lets the work selves wake up in the outside world for the first time."
+  },
+  {
+   "name": "Shrinking",
+   "cat": "ott",
+   "where": "Apple TV+",
+   "eps": "Ongoing",
+   "moods": [
+    "laugh",
+    "cry",
+    "cozy"
+   ],
+   "time": "night",
+   "premise": "A grieving therapist starts telling his patients exactly what he thinks, and it changes everyone's lives, including his own.",
+   "verdict": "Worth it: funny and kind about hard things.",
+   "spoiler": "Harrison Ford's grumpy senior therapist steals the show."
+  },
+  {
+   "name": "Heartstopper",
+   "cat": "ott",
+   "where": "Netflix",
+   "eps": "3 seasons, 24 episodes",
+   "moods": [
+    "cozy",
+    "cry"
+   ],
+   "time": "night",
+   "premise": "Two British schoolboys, Charlie and Nick, go from friends to something more.",
+   "verdict": "Worth it: gentle, hopeful and short enough for one sitting.",
+   "spoiler": "The story moves toward the end of school, with the last chapter planned as a film."
+  },
+  {
+   "name": "Emily in Paris",
+   "cat": "ott",
+   "where": "Netflix",
+   "eps": "Ongoing",
+   "moods": [
+    "cozy",
+    "laugh"
+   ],
+   "time": "weekend",
+   "premise": "A Chicago marketing executive moves to Paris for work and gets a new life, new friends and complicated romance.",
+   "verdict": "Worth it as pure fun: watch for the outfits, not the logic.",
+   "spoiler": "The love triangle around Emily and Gabriel keeps restarting every season."
+  },
+  {
+   "name": "One Piece",
+   "cat": "ott",
+   "where": "Netflix",
+   "eps": "Ongoing",
+   "moods": [
+    "action",
+    "laugh"
+   ],
+   "time": "weekend",
+   "premise": "The live-action take on the hit manga: Luffy and his crew set sail to find the legendary treasure, One Piece.",
+   "verdict": "Worth it: a rare live-action anime adaptation that fans liked.",
+   "spoiler": "Season 1 ends with the crew heading into the Grand Line."
+  },
+  {
+   "name": "Never Have I Ever",
+   "cat": "ott",
+   "where": "Netflix",
+   "eps": "4 seasons, 40 episodes",
+   "moods": [
+    "laugh",
+    "cozy"
+   ],
+   "time": "night",
+   "premise": "Devi, an Indian-American teen in California, wants a cooler life and a boyfriend after a terrible year.",
+   "verdict": "Worth it: funny, quick and very relatable.",
+   "spoiler": "The love triangle with Paxton and Ben runs all four seasons."
+  },
+  {
+   "name": "Ghosts",
+   "cat": "series",
+   "where": "CBS in the US; other platforms elsewhere",
+   "eps": "Ongoing",
+   "moods": [
+    "laugh",
+    "cozy"
+   ],
+   "time": "short",
+   "premise": "A young couple inherits a country house full of ghosts from different centuries, and only one of them can see them.",
+   "verdict": "Worth it: silly, warm and easy to start.",
+   "spoiler": "Each ghost has a mystery about how they died, revealed bit by bit."
+  },
+  {
+   "name": "Frieren: Beyond Journey's End",
+   "cat": "anime",
+   "where": "Crunchyroll",
+   "eps": "28 episodes in season 1",
+   "moods": [
+    "cozy",
+    "cry"
+   ],
+   "time": "weekend",
+   "premise": "After her party defeats the Demon King, an elf mage who lives for centuries sets out to understand the friends she outlived.",
+   "verdict": "Worth it: one of the most beautiful anime in years.",
+   "spoiler": "Frieren travels with new apprentices toward the place where souls rest."
+  },
+  {
+   "name": "Spy x Family",
+   "cat": "anime",
+   "where": "Crunchyroll or Netflix",
+   "eps": "3 seasons so far",
+   "moods": [
+    "laugh",
+    "action",
+    "cozy"
+   ],
+   "time": "weekend",
+   "premise": "A spy builds a fake family for a mission, not knowing his wife is an assassin and his adopted daughter can read minds.",
+   "verdict": "Worth it: action, comedy and family warmth in one.",
+   "spoiler": "Anya keeps reading everyone's secrets, and nobody else in the family knows the full truth."
+  },
+  {
+   "name": "Sakamoto Days",
+   "cat": "anime",
+   "where": "Netflix",
+   "eps": "Ongoing",
+   "moods": [
+    "action",
+    "laugh"
+   ],
+   "time": "night",
+   "premise": "The deadliest hitman alive retires, gets married and runs a corner shop, until his past comes looking for him.",
+   "verdict": "Worth it: fast, funny, with great fight choreography.",
+   "spoiler": "A huge bounty on Sakamoto brings wave after wave of assassins."
+  },
+  {
+   "name": "One Piece (anime)",
+   "cat": "anime",
+   "where": "Crunchyroll, with some seasons on Netflix",
+   "eps": "1,100+ episodes",
+   "moods": [
+    "action",
+    "laugh",
+    "cry"
+   ],
+   "time": "weekend",
+   "premise": "Rubber-bodied pirate Monkey D. Luffy sails with his crew to find the greatest treasure in the world.",
+   "verdict": "Worth it if you want a show for years, not weeks.",
+   "spoiler": "The Marineford arc is the turning point fans warn you about."
+  },
+  {
+   "name": "Haikyu!!",
+   "cat": "anime",
+   "where": "Crunchyroll or Netflix",
+   "eps": "4 seasons, 85 episodes, plus films",
+   "moods": [
+    "action",
+    "cry"
+   ],
+   "time": "weekend",
+   "premise": "A short but fearless boy joins his high school volleyball team and teams up with a genius setter he can't stand.",
+   "verdict": "Worth it: the sports anime that makes you care about volleyball.",
+   "spoiler": "Karasuno's tournament against Shiratorizawa in season 3 is the high point."
+  },
+  {
+   "name": "Kaguya-sama: Love Is War",
+   "cat": "anime",
+   "where": "Crunchyroll",
+   "eps": "3 seasons, 37 episodes",
+   "moods": [
+    "laugh"
+   ],
+   "time": "short",
+   "premise": "Two student council geniuses are in love but too proud to confess, so they scheme to make the other one say it first.",
+   "verdict": "Worth it: the funniest rom-com anime around.",
+   "spoiler": "Season 3 finally moves the romance forward at the school festival."
+  },
+  {
+   "name": "The Apothecary Diaries",
+   "cat": "anime",
+   "where": "Crunchyroll or Netflix",
+   "eps": "2 seasons, 48 episodes",
+   "moods": [
+    "mind",
+    "cozy"
+   ],
+   "time": "weekend",
+   "premise": "A young apothecary working as a palace maid uses her knowledge of medicine to solve mysteries in the imperial court.",
+   "verdict": "Worth it: clever, calm and addictive.",
+   "spoiler": "The handsome official Jinshi has a secret about who he really is."
+  },
+  {
+   "name": "Blue Lock",
+   "cat": "anime",
+   "where": "Crunchyroll",
+   "eps": "2 seasons, 38 episodes",
+   "moods": [
+    "action",
+    "thrill"
+   ],
+   "time": "night",
+   "premise": "Japan locks 300 young strikers in a training facility to find the world's most selfish goal scorer.",
+   "verdict": "Worth it for sports fans who like a battle-royale twist.",
+   "spoiler": "Isagi and his teammates take on Japan's under-20 team in season 2."
+  },
+  {
+   "name": "Crash Landing on You",
+   "cat": "kdrama",
+   "where": "Netflix",
+   "eps": "16 episodes",
+   "moods": [
+    "cozy",
+    "cry",
+    "laugh"
+   ],
+   "time": "weekend",
+   "premise": "A South Korean heiress is blown off course while paragliding and lands in North Korea, in the life of an army captain.",
+   "verdict": "Worth it: the comfort K-drama people rewatch every winter.",
+   "spoiler": "Yes, it ends well, and the Switzerland scenes come back."
+  },
+  {
+   "name": "Twenty-Five Twenty-One",
+   "cat": "kdrama",
+   "where": "Netflix",
+   "eps": "16 episodes",
+   "moods": [
+    "cry",
+    "cozy"
+   ],
+   "time": "weekend",
+   "premise": "In 1998, a teenage fencer chasing her dream meets a young man whose family lost everything in the financial crisis.",
+   "verdict": "Worth it: a beautiful coming-of-age story.",
+   "spoiler": "The ending divides fans, so bring tissues."
+  },
+  {
+   "name": "Extraordinary Attorney Woo",
+   "cat": "kdrama",
+   "where": "Netflix",
+   "eps": "16 episodes",
+   "moods": [
+    "cozy",
+    "mind",
+    "cry"
+   ],
+   "time": "weekend",
+   "premise": "A brilliant young lawyer on the autism spectrum starts at a big law firm, with a love of whales and perfect recall of the law.",
+   "verdict": "Worth it: warm, clever courtroom cases every episode.",
+   "spoiler": "Woo's past with the firm's rival boss comes out in the last episodes."
+  },
+  {
+   "name": "Business Proposal",
+   "cat": "kdrama",
+   "where": "Netflix",
+   "eps": "12 episodes",
+   "moods": [
+    "laugh",
+    "cozy"
+   ],
+   "time": "night",
+   "premise": "A woman goes on a blind date in her friend's place to scare the man off, and he turns out to be her new boss.",
+   "verdict": "Worth it: a quick, very funny rom-com.",
+   "spoiler": "The second couple, the secretary and the best friend, gets just as much love from fans."
+  },
+  {
+   "name": "Queen of Tears",
+   "cat": "kdrama",
+   "where": "Netflix",
+   "eps": "16 episodes",
+   "moods": [
+    "cry",
+    "laugh"
+   ],
+   "time": "weekend",
+   "premise": "A married couple from very different families, a chaebol heiress and a country lawyer, face a crisis that tests everything.",
+   "verdict": "Worth it: one of the biggest K-drama hits of recent years.",
+   "spoiler": "A health crisis brings the couple back together just as a hostile takeover hits her family."
+  },
+  {
+   "name": "Lovely Runner",
+   "cat": "kdrama",
+   "where": "Viki or Prime Video in many countries",
+   "eps": "16 episodes",
+   "moods": [
+    "cozy",
+    "cry",
+    "laugh"
+   ],
+   "time": "weekend",
+   "premise": "A devoted fan travels back in time to her school days to save the K-pop star she loves.",
+   "verdict": "Worth it: the time-travel romance that took over social media.",
+   "spoiler": "Every time she changes the past, the future shifts in a way she didn't plan."
+  },
+  {
+   "name": "When Life Gives You Tangerines",
+   "cat": "kdrama",
+   "where": "Netflix",
+   "eps": "16 episodes",
+   "moods": [
+    "cry",
+    "cozy"
+   ],
+   "time": "weekend",
+   "premise": "A family saga on Jeju Island that follows a bold girl and the quiet boy who loves her across a lifetime.",
+   "verdict": "Worth it: everyone who watched it says to have tissues ready.",
+   "spoiler": "The final episodes jump decades ahead and close every thread."
+  },
+  {
+   "name": "Reply 1988",
+   "cat": "kdrama",
+   "where": "Netflix in many countries",
+   "eps": "20 episodes",
+   "moods": [
+    "cozy",
+    "cry",
+    "laugh"
+   ],
+   "time": "weekend",
+   "premise": "Five families on one alley in Seoul in 1988, and the teenage friends growing up together there.",
+   "verdict": "Worth it: often named the best K-drama ever made.",
+   "spoiler": "The show keeps you guessing who the heroine marries until the very end."
+  },
+  {
+   "name": "Panchayat",
+   "cat": "ott",
+   "india": true,
+   "where": "Prime Video",
+   "eps": "Several seasons, about 8 episodes each",
+   "moods": [
+    "laugh",
+    "cozy"
+   ],
+   "time": "weekend",
+   "premise": "An engineering graduate takes a low-paying job as secretary of the village council office in Phulera, a remote village in Uttar Pradesh, and slowly finds his place there.",
+   "verdict": "Worth it: gentle, funny and full of heart, with a village you will miss when it ends.",
+   "spoiler": "Abhishek keeps studying to escape Phulera, but the village and its people keep pulling him back in."
+  },
+  {
+   "name": "Kota Factory",
+   "cat": "ott",
+   "india": true,
+   "where": "Netflix",
+   "eps": "Several seasons",
+   "moods": [
+    "cry",
+    "mind"
+   ],
+   "time": "night",
+   "premise": "Students in Kota, India's coaching-centre city, prepare for the IIT entrance exam under the eye of their favourite teacher, Jeetu Bhaiya. Shot mostly in black and white.",
+   "verdict": "Worth it: anyone who has sat a big exam will see themselves in it.",
+   "spoiler": "Vaibhav's choice of coaching centre and his friendships matter more than his rank by the end."
+  },
+  {
+   "name": "Gullak",
+   "cat": "sitcoms",
+   "india": true,
+   "where": "SonyLIV",
+   "eps": "Several seasons, short episodes",
+   "moods": [
+    "laugh",
+    "cozy",
+    "cry"
+   ],
+   "time": "short",
+   "premise": "The everyday life of the Mishra family in a small north Indian town, told by the family's clay piggy bank.",
+   "verdict": "Worth it: short, warm episodes that feel like visiting your own family.",
+   "spoiler": "The brothers grow up and the family's money worries change, but the small fights and big love stay the same."
+  },
+  {
+   "name": "Aspirants",
+   "cat": "ott",
+   "india": true,
+   "where": "Prime Video",
+   "eps": "Several seasons",
+   "moods": [
+    "cry",
+    "mind"
+   ],
+   "time": "night",
+   "premise": "Three friends prepare for India's toughest civil services exam in Delhi, and years later their lives look very different.",
+   "verdict": "Worth it: a story about friendship, ambition and second chances.",
+   "spoiler": "Only one of the three friends clears the exam, and the story jumps between their student days and the present."
+  },
+  {
+   "name": "Rocket Boys",
+   "cat": "ott",
+   "india": true,
+   "where": "SonyLIV",
+   "eps": "2 seasons",
+   "moods": [
+    "mind",
+    "cry"
+   ],
+   "time": "weekend",
+   "premise": "The story of scientists Homi J. Bhabha and Vikram Sarabhai and how they built India's nuclear and space programmes.",
+   "verdict": "Worth it: big history told through two very human friends.",
+   "spoiler": "A young APJ Abdul Kalam appears as part of Sarabhai's rocket team."
+  },
+  {
+   "name": "TVF Pitchers",
+   "cat": "ott",
+   "india": true,
+   "where": "ZEE5",
+   "eps": "2 seasons",
+   "moods": [
+    "laugh",
+    "thrill"
+   ],
+   "time": "night",
+   "premise": "Four friends quit their jobs to build a startup, and learn the hard way how much it takes.",
+   "verdict": "Worth it: the show that started India's web series boom, and still funny.",
+   "spoiler": "Naveen's big idea changes several times before the friends find something investors want."
+  },
+  {
+   "name": "Yeh Meri Family",
+   "cat": "sitcoms",
+   "india": true,
+   "where": "Amazon MX Player",
+   "eps": "Several seasons",
+   "moods": [
+    "laugh",
+    "cozy"
+   ],
+   "time": "short",
+   "premise": "A 12-year-old boy's summer holidays in the 1990s, with his strict mother, easy-going father and annoying siblings.",
+   "verdict": "Worth it: pure nostalgia for anyone who grew up with landlines and summer vacations.",
+   "spoiler": "Harshu's battles with his mother end with him understanding her a lot better."
+  },
+  {
+   "name": "Taarak Mehta Ka Ooltah Chashmah",
+   "cat": "sitcoms",
+   "india": true,
+   "where": "SonyLIV",
+   "eps": "Thousands of episodes since 2008",
+   "moods": [
+    "laugh",
+    "cozy"
+   ],
+   "time": "short",
+   "premise": "Families of every background live side by side in Gokuldham Society, Mumbai, solving small problems together.",
+   "verdict": "Worth it: a family comedy that every age in the house can watch together.",
+   "spoiler": "Jethalal's schemes almost always go wrong, and Tapu Sena usually saves the day."
+  }
  ],
  "quizzes": [
-  {"clues": ["A camera crew films a dull office", "A paper company in Scranton", "A boss who loves the line \"that's what she said\""], "options": ["Parks and Recreation", "The Office", "Brooklyn Nine-Nine", "Superstore"], "a": 1},
-  {"clues": ["A coffee shop called Central Perk", "Six friends in New York", "\"We were on a break!\""], "options": ["How I Met Your Mother", "Seinfeld", "Friends", "New Girl"], "a": 2},
-  {"clues": ["An elf mage who lives for centuries", "Her party already defeated the Demon King", "She travels to understand her old friends"], "options": ["Frieren: Beyond Journey's End", "Mushoku Tensei", "Re:Zero", "Delicious in Dungeon"], "a": 0},
-  {"clues": ["A paraglider blown across a border", "A North Korean army captain", "Switzerland matters later"], "options": ["Descendants of the Sun", "Crash Landing on You", "Goblin", "Hometown Cha-Cha-Cha"], "a": 1},
-  {"clues": ["A detective with a toy-like attitude", "A captain who rarely smiles", "Yearly Halloween heists"], "options": ["The Rookie", "Brooklyn Nine-Nine", "Psych", "Reno 911!"], "a": 1},
-  {"clues": ["A spy needs a fake family", "His wife is secretly an assassin", "His daughter can read minds"], "options": ["Spy x Family", "Assassination Classroom", "Mission: Yozakura Family", "Darker than Black"], "a": 0},
-  {"clues": ["Nevermore Academy", "A hand called Thing", "A dance that went viral"], "options": ["Sabrina", "Wednesday", "Locke & Key", "Riverdale"], "a": 1},
-  {"clues": ["An American coach in English football", "A sign that says \"Believe\"", "AFC Richmond"], "options": ["Ted Lasso", "Welcome to Wrexham", "Sunderland 'Til I Die", "The Club"], "a": 0},
-  {"clues": ["A lawyer who loves whales", "Hanbada law firm", "Her name reads the same backwards"], "options": ["Extraordinary Attorney Woo", "Big Mouth", "Law School", "Hyena"], "a": 0},
-  {"clues": ["Work memories and home memories are split", "Lumon Industries", "Macrodata Refinement"], "options": ["Black Mirror", "Severance", "Westworld", "Dark"], "a": 1},
-  {"clues": ["A short boy who can jump very high", "A genius setter he argues with", "Karasuno High"], "options": ["Kuroko's Basketball", "Blue Lock", "Haikyu!!", "Ace of Diamond"], "a": 2},
-  {"clues": ["A rich family loses everything", "They move to a town they bought as a joke", "A motel called the Rosebud"], "options": ["Arrested Development", "Schitt's Creek", "Gilmore Girls", "The Good Place"], "a": 1},
-  {"clues": ["A Chicago chef returns home", "A family sandwich shop", "\"Yes, chef!\""], "options": ["The Bear", "Boiling Point", "Kitchen Confidential", "Burnt"], "a": 0},
-  {"clues": ["A palace maid who knows poisons", "The imperial court's mysteries", "A beautiful official named Jinshi"], "options": ["The Apothecary Diaries", "Snow White with the Red Hair", "Ascendance of a Bookworm", "Fruits Basket"], "a": 0},
-  {"clues": ["A fake blind date", "Her date turns out to be her new boss", "A quick 12-episode rom-com"], "options": ["What's Wrong with Secretary Kim", "Business Proposal", "Her Private Life", "Strong Woman Do Bong-soon"], "a": 1},
-  {"clues": ["Leslie Knope", "Pawnee, Indiana", "A pit that should become a park"], "options": ["Parks and Recreation", "Veep", "Community", "30 Rock"], "a": 0},
-  {"clues": ["A retired hitman runs a corner shop", "He gained a lot of weight", "A huge bounty on his head"], "options": ["Sakamoto Days", "Chainsaw Man", "Mashle", "Hitorijime"], "a": 0},
-  {"clues": ["Five families on one alley", "Seoul in 1988", "Who will she marry?"], "options": ["Reply 1988", "My Mister", "Hospital Playlist", "Itaewon Class"], "a": 0},
-  {"clues": ["A teen fencer in 1998", "The Asian financial crisis", "A sports reporter's first job"], "options": ["Twenty-Five Twenty-One", "Start-Up", "Run On", "Weightlifting Fairy Kim Bok-joo"], "a": 0},
-  {"clues": ["Three neighbours make a podcast", "A New York apartment building", "A new mystery every season"], "options": ["Only Murders in the Building", "The Afterparty", "Poker Face", "Bones"], "a": 0},
-  {"clues": ["A young genius in Texas", "He starts high school at nine", "A prequel to a famous sitcom"], "options": ["Young Sheldon", "The Wonder Years", "Malcolm in the Middle", "Everybody Hates Chris"], "a": 0},
-  {"clues": ["A rubber-bodied pirate", "A straw hat", "A treasure everyone is chasing"], "options": ["Naruto", "One Piece", "Fairy Tail", "Black Clover"], "a": 1},
-  {"clues": ["Two student council geniuses", "Both too proud to confess", "Every episode keeps score"], "options": ["Kaguya-sama: Love Is War", "Toradora!", "Horimiya", "My Dress-Up Darling"], "a": 0},
-  {"clues": ["A fan travels back in time", "She wants to save her favourite idol", "A yellow umbrella"], "options": ["Lovely Runner", "Goblin", "Tomorrow", "Moon Lovers"], "a": 0},
-  {"clues": ["Charlie and Nick", "A British school", "Leaves drawn on screen"], "options": ["Heartstopper", "Sex Education", "Young Royals", "Elite"], "a": 0},
-  {"clues": ["A Chicago marketer moves to France", "A chef named Gabriel", "Outfits everyone talks about"], "options": ["Emily in Paris", "Lupin", "Call My Agent!", "Gossip Girl"], "a": 0},
-  {"clues": ["300 strikers locked in a facility", "Only the most selfish scorer survives", "Japan's football future"], "options": ["Blue Lock", "Captain Tsubasa", "Aoashi", "Inazuma Eleven"], "a": 0},
-  {"clues": ["Three households, one family", "Filmed like a documentary", "Phil, Claire and their kids"], "options": ["Modern Family", "Black-ish", "The Middle", "Fresh Off the Boat"], "a": 0},
-  {"clues": ["A school in Philadelphia", "Teachers with no money and big hearts", "Janine Teagues"], "options": ["Abbott Elementary", "Bad Teacher", "Community", "Glee"], "a": 0},
-  {"clues": ["A chaebol heiress and a country lawyer", "A marriage in trouble", "A hostile takeover"], "options": ["Queen of Tears", "The Heirs", "Boys Over Flowers", "Vincenzo"], "a": 0}
+  {
+   "clues": [
+    "A camera crew films a dull office",
+    "A paper company in Scranton",
+    "A boss who loves the line \"that's what she said\""
+   ],
+   "options": [
+    "Parks and Recreation",
+    "The Office",
+    "Brooklyn Nine-Nine",
+    "Superstore"
+   ],
+   "a": 1
+  },
+  {
+   "clues": [
+    "A coffee shop called Central Perk",
+    "Six friends in New York",
+    "\"We were on a break!\""
+   ],
+   "options": [
+    "How I Met Your Mother",
+    "Seinfeld",
+    "Friends",
+    "New Girl"
+   ],
+   "a": 2
+  },
+  {
+   "clues": [
+    "An elf mage who lives for centuries",
+    "Her party already defeated the Demon King",
+    "She travels to understand her old friends"
+   ],
+   "options": [
+    "Frieren: Beyond Journey's End",
+    "Mushoku Tensei",
+    "Re:Zero",
+    "Delicious in Dungeon"
+   ],
+   "a": 0
+  },
+  {
+   "clues": [
+    "A paraglider blown across a border",
+    "A North Korean army captain",
+    "Switzerland matters later"
+   ],
+   "options": [
+    "Descendants of the Sun",
+    "Crash Landing on You",
+    "Goblin",
+    "Hometown Cha-Cha-Cha"
+   ],
+   "a": 1
+  },
+  {
+   "clues": [
+    "A detective with a toy-like attitude",
+    "A captain who rarely smiles",
+    "Yearly Halloween heists"
+   ],
+   "options": [
+    "The Rookie",
+    "Brooklyn Nine-Nine",
+    "Psych",
+    "Reno 911!"
+   ],
+   "a": 1
+  },
+  {
+   "clues": [
+    "A spy needs a fake family",
+    "His wife is secretly an assassin",
+    "His daughter can read minds"
+   ],
+   "options": [
+    "Spy x Family",
+    "Assassination Classroom",
+    "Mission: Yozakura Family",
+    "Darker than Black"
+   ],
+   "a": 0
+  },
+  {
+   "clues": [
+    "Nevermore Academy",
+    "A hand called Thing",
+    "A dance that went viral"
+   ],
+   "options": [
+    "Sabrina",
+    "Wednesday",
+    "Locke & Key",
+    "Riverdale"
+   ],
+   "a": 1
+  },
+  {
+   "clues": [
+    "An American coach in English football",
+    "A sign that says \"Believe\"",
+    "AFC Richmond"
+   ],
+   "options": [
+    "Ted Lasso",
+    "Welcome to Wrexham",
+    "Sunderland 'Til I Die",
+    "The Club"
+   ],
+   "a": 0
+  },
+  {
+   "clues": [
+    "A lawyer who loves whales",
+    "Hanbada law firm",
+    "Her name reads the same backwards"
+   ],
+   "options": [
+    "Extraordinary Attorney Woo",
+    "Big Mouth",
+    "Law School",
+    "Hyena"
+   ],
+   "a": 0
+  },
+  {
+   "clues": [
+    "Work memories and home memories are split",
+    "Lumon Industries",
+    "Macrodata Refinement"
+   ],
+   "options": [
+    "Black Mirror",
+    "Severance",
+    "Westworld",
+    "Dark"
+   ],
+   "a": 1
+  },
+  {
+   "clues": [
+    "A short boy who can jump very high",
+    "A genius setter he argues with",
+    "Karasuno High"
+   ],
+   "options": [
+    "Kuroko's Basketball",
+    "Blue Lock",
+    "Haikyu!!",
+    "Ace of Diamond"
+   ],
+   "a": 2
+  },
+  {
+   "clues": [
+    "A rich family loses everything",
+    "They move to a town they bought as a joke",
+    "A motel called the Rosebud"
+   ],
+   "options": [
+    "Arrested Development",
+    "Schitt's Creek",
+    "Gilmore Girls",
+    "The Good Place"
+   ],
+   "a": 1
+  },
+  {
+   "clues": [
+    "A Chicago chef returns home",
+    "A family sandwich shop",
+    "\"Yes, chef!\""
+   ],
+   "options": [
+    "The Bear",
+    "Boiling Point",
+    "Kitchen Confidential",
+    "Burnt"
+   ],
+   "a": 0
+  },
+  {
+   "clues": [
+    "A palace maid who knows poisons",
+    "The imperial court's mysteries",
+    "A beautiful official named Jinshi"
+   ],
+   "options": [
+    "The Apothecary Diaries",
+    "Snow White with the Red Hair",
+    "Ascendance of a Bookworm",
+    "Fruits Basket"
+   ],
+   "a": 0
+  },
+  {
+   "clues": [
+    "A fake blind date",
+    "Her date turns out to be her new boss",
+    "A quick 12-episode rom-com"
+   ],
+   "options": [
+    "What's Wrong with Secretary Kim",
+    "Business Proposal",
+    "Her Private Life",
+    "Strong Woman Do Bong-soon"
+   ],
+   "a": 1
+  },
+  {
+   "clues": [
+    "Leslie Knope",
+    "Pawnee, Indiana",
+    "A pit that should become a park"
+   ],
+   "options": [
+    "Parks and Recreation",
+    "Veep",
+    "Community",
+    "30 Rock"
+   ],
+   "a": 0
+  },
+  {
+   "clues": [
+    "A retired hitman runs a corner shop",
+    "He gained a lot of weight",
+    "A huge bounty on his head"
+   ],
+   "options": [
+    "Sakamoto Days",
+    "Chainsaw Man",
+    "Mashle",
+    "Hitorijime"
+   ],
+   "a": 0
+  },
+  {
+   "clues": [
+    "Five families on one alley",
+    "Seoul in 1988",
+    "Who will she marry?"
+   ],
+   "options": [
+    "Reply 1988",
+    "My Mister",
+    "Hospital Playlist",
+    "Itaewon Class"
+   ],
+   "a": 0
+  },
+  {
+   "clues": [
+    "A teen fencer in 1998",
+    "The Asian financial crisis",
+    "A sports reporter's first job"
+   ],
+   "options": [
+    "Twenty-Five Twenty-One",
+    "Start-Up",
+    "Run On",
+    "Weightlifting Fairy Kim Bok-joo"
+   ],
+   "a": 0
+  },
+  {
+   "clues": [
+    "Three neighbours make a podcast",
+    "A New York apartment building",
+    "A new mystery every season"
+   ],
+   "options": [
+    "Only Murders in the Building",
+    "The Afterparty",
+    "Poker Face",
+    "Bones"
+   ],
+   "a": 0
+  },
+  {
+   "clues": [
+    "A young genius in Texas",
+    "He starts high school at nine",
+    "A prequel to a famous sitcom"
+   ],
+   "options": [
+    "Young Sheldon",
+    "The Wonder Years",
+    "Malcolm in the Middle",
+    "Everybody Hates Chris"
+   ],
+   "a": 0
+  },
+  {
+   "clues": [
+    "A rubber-bodied pirate",
+    "A straw hat",
+    "A treasure everyone is chasing"
+   ],
+   "options": [
+    "Naruto",
+    "One Piece",
+    "Fairy Tail",
+    "Black Clover"
+   ],
+   "a": 1
+  },
+  {
+   "clues": [
+    "Two student council geniuses",
+    "Both too proud to confess",
+    "Every episode keeps score"
+   ],
+   "options": [
+    "Kaguya-sama: Love Is War",
+    "Toradora!",
+    "Horimiya",
+    "My Dress-Up Darling"
+   ],
+   "a": 0
+  },
+  {
+   "clues": [
+    "A fan travels back in time",
+    "She wants to save her favourite idol",
+    "A yellow umbrella"
+   ],
+   "options": [
+    "Lovely Runner",
+    "Goblin",
+    "Tomorrow",
+    "Moon Lovers"
+   ],
+   "a": 0
+  },
+  {
+   "clues": [
+    "Charlie and Nick",
+    "A British school",
+    "Leaves drawn on screen"
+   ],
+   "options": [
+    "Heartstopper",
+    "Sex Education",
+    "Young Royals",
+    "Elite"
+   ],
+   "a": 0
+  },
+  {
+   "clues": [
+    "A Chicago marketer moves to France",
+    "A chef named Gabriel",
+    "Outfits everyone talks about"
+   ],
+   "options": [
+    "Emily in Paris",
+    "Lupin",
+    "Call My Agent!",
+    "Gossip Girl"
+   ],
+   "a": 0
+  },
+  {
+   "clues": [
+    "300 strikers locked in a facility",
+    "Only the most selfish scorer survives",
+    "Japan's football future"
+   ],
+   "options": [
+    "Blue Lock",
+    "Captain Tsubasa",
+    "Aoashi",
+    "Inazuma Eleven"
+   ],
+   "a": 0
+  },
+  {
+   "clues": [
+    "Three households, one family",
+    "Filmed like a documentary",
+    "Phil, Claire and their kids"
+   ],
+   "options": [
+    "Modern Family",
+    "Black-ish",
+    "The Middle",
+    "Fresh Off the Boat"
+   ],
+   "a": 0
+  },
+  {
+   "clues": [
+    "A school in Philadelphia",
+    "Teachers with no money and big hearts",
+    "Janine Teagues"
+   ],
+   "options": [
+    "Abbott Elementary",
+    "Bad Teacher",
+    "Community",
+    "Glee"
+   ],
+   "a": 0
+  },
+  {
+   "clues": [
+    "A chaebol heiress and a country lawyer",
+    "A marriage in trouble",
+    "A hostile takeover"
+   ],
+   "options": [
+    "Queen of Tears",
+    "The Heirs",
+    "Boys Over Flowers",
+    "Vincenzo"
+   ],
+   "a": 0
+  },
+  {
+   "clues": [
+    "A village council office",
+    "Phulera, Uttar Pradesh",
+    "A city boy who wants to leave"
+   ],
+   "options": [
+    "Gullak",
+    "Panchayat",
+    "Aspirants",
+    "Kota Factory"
+   ],
+   "a": 1
+  },
+  {
+   "clues": [
+    "Mostly in black and white",
+    "An entrance exam for IIT",
+    "Jeetu Bhaiya"
+   ],
+   "options": [
+    "Kota Factory",
+    "TVF Pitchers",
+    "Aspirants",
+    "Rocket Boys"
+   ],
+   "a": 0
+  },
+  {
+   "clues": [
+    "A clay piggy bank tells the story",
+    "The Mishra family",
+    "A small town in north India"
+   ],
+   "options": [
+    "Yeh Meri Family",
+    "Panchayat",
+    "Gullak",
+    "Taarak Mehta Ka Ooltah Chashmah"
+   ],
+   "a": 2
+  }
  ]
 }
