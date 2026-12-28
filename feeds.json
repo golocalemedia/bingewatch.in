@@ -425,10 +425,10 @@
  },
  "note_firebase": "Star ratings and emoji reactions are stored in your Firebase project. Paste the web app config from Firebase here (it is meant to be public). Until it is filled in, the ratings box stays hidden.",
  "firebase": {
-  "apiKey": "",
-  "authDomain": "",
-  "projectId": "",
-  "appId": ""
+  "apiKey": "AIzaSyDknqmdnBdVdgY3dgDmBM0etRiAUdzDiy8",
+  "authDomain": "bingewatch-e3500.firebaseapp.com",
+  "projectId": "bingewatch-e3500",
+  "appId": "1:827582213185:web:30b856d519e0aac6332ac0"
  },
  "reactions": [
   [
