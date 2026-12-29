@@ -1,7 +1,7 @@
 {
  "site": {
   "name": "BingeWatch",
-  "tagline": "What to binge next: trending series, anime, K-dramas, sitcoms, trailers and game reviews, updated every few minutes.",
+  "tagline": "What to binge next: trending series, movies, anime, K-dramas, trailers and game reviews, updated every few minutes.",
   "url": "https://www.bingewatch.in",
   "publisher": "Golocale Media AI LLP",
   "contactEmail": "connect@bingewatch.in",
@@ -494,10 +494,6 @@
    "tvn",
    "jtbc",
    "k-pop"
-  ],
-  "sitcoms": [
-   "sitcom",
-   "comedy series"
   ],
   "games": [
    "playstation",

@@ -3,7 +3,7 @@
  "summaries": [
   {
    "name": "Friends",
-   "cat": "sitcoms",
+   "cat": "series",
    "where": "Netflix or JioHotstar, depending on your country",
    "eps": "10 seasons, 236 episodes",
    "moods": [
@@ -17,7 +17,7 @@
   },
   {
    "name": "The Office",
-   "cat": "sitcoms",
+   "cat": "series",
    "where": "Peacock in the US; other platforms elsewhere",
    "eps": "9 seasons, 201 episodes",
    "moods": [
@@ -31,7 +31,7 @@
   },
   {
    "name": "Brooklyn Nine-Nine",
-   "cat": "sitcoms",
+   "cat": "series",
    "where": "Netflix in many countries",
    "eps": "8 seasons, 153 episodes",
    "moods": [
@@ -44,7 +44,7 @@
   },
   {
    "name": "Abbott Elementary",
-   "cat": "sitcoms",
+   "cat": "series",
    "where": "ABC in the US; Disney+ in many countries",
    "eps": "Ongoing",
    "moods": [
@@ -58,7 +58,7 @@
   },
   {
    "name": "Parks and Recreation",
-   "cat": "sitcoms",
+   "cat": "series",
    "where": "Peacock in the US; other platforms elsewhere",
    "eps": "7 seasons, 125 episodes",
    "moods": [
@@ -72,7 +72,7 @@
   },
   {
    "name": "Modern Family",
-   "cat": "sitcoms",
+   "cat": "series",
    "where": "Disney+ or JioHotstar in many countries",
    "eps": "11 seasons, 250 episodes",
    "moods": [
@@ -86,7 +86,7 @@
   },
   {
    "name": "Schitt's Creek",
-   "cat": "sitcoms",
+   "cat": "series",
    "where": "Netflix or Prime Video in many countries",
    "eps": "6 seasons, 80 episodes",
    "moods": [
@@ -131,7 +131,7 @@
   },
   {
    "name": "Young Sheldon",
-   "cat": "sitcoms",
+   "cat": "series",
    "where": "Netflix or JioHotstar in many countries",
    "eps": "7 seasons, 141 episodes",
    "moods": [
@@ -532,7 +532,7 @@
   },
   {
    "name": "Gullak",
-   "cat": "sitcoms",
+   "cat": "series",
    "india": true,
    "where": "SonyLIV",
    "eps": "Several seasons, short episodes",
@@ -593,7 +593,7 @@
   },
   {
    "name": "Yeh Meri Family",
-   "cat": "sitcoms",
+   "cat": "series",
    "india": true,
    "where": "Amazon MX Player",
    "eps": "Several seasons",
@@ -608,7 +608,7 @@
   },
   {
    "name": "Taarak Mehta Ka Ooltah Chashmah",
-   "cat": "sitcoms",
+   "cat": "series",
    "india": true,
    "where": "SonyLIV",
    "eps": "Thousands of episodes since 2008",
