@@ -518,7 +518,7 @@
  "perCategory": 24,
  "note_ads": "Google Ad Manager network 1063105. Create these ad units with these names and sizes. The video player plays only when 'videoAdTag' holds a VAST tag from an Ad Manager video ad unit; leave it empty until then.",
  "ads": {
-  "network": "1063105",
+  "network": "23420356723",
   "units": {
    "ad-leaderboard": {
     "unit": "bingewatch_leaderboard",
